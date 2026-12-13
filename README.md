@@ -41,8 +41,25 @@ Trabalho a ser entregue ao projeto de Rasonware e Keylog com Python do curso de 
       
 - 4 - _Conclusão sobre Python para Rasonware_
   - Não há dúvidas que a linguagem Python e suas bibliotecas se destacam para facilitar o entedimento do funcionamento de ataques do tipo rasonware, assim como sua capacidade, através de inúmeras bibliotecas, capacitar o "Blue Team" a criar e utilizar da linguagem para poder aprimorar e fortalecer as técnicas de proteção contra vários tipos de ameças cybernéticas.
-  - Com a massiva utilização de ferramentas de IA, cabe ao profissional de cyber segurança, atentar-se à utilização de ferramentas auxiliares de IA para a detecção de malwares e a habilidade em sempre aprimorar e melhorar a infraestrutura e a utilização de ferramentas e softwares disponíveis para a proteção do ambiente. Nesse sentido, o python e suas bibliotecas se tornam imprescindíveis para o enfrentamento desse desafio. 
- 
+  - Com a massiva utilização de ferramentas de IA, cabe ao profissional de cyber segurança, atentar-se à utilização de ferramentas auxiliares de IA para a detecção de malwares e a habilidade em sempre aprimorar e melhorar a infraestrutura e a utilização de ferramentas e softwares disponíveis para a proteção do ambiente. Nesse sentido, o python e suas bibliotecas se tornam imprescindíveis para o enfrentamento desse desafio.
+
+- 5 - _Keylogger_
+  - O keylogger é uma ferramenta muito utilizada para uso indevido de captura de informações de um computador. Atua de forma silenciosa em segundo plano como um tipo de software espião (_spyware_). Seu objetivo é capturar dados pessoais do usuário do computador, como senhas, dados bancários e informações corporativas.
+  - O keylogger é utilizado há muito tempo na área da informática como técnica de intrusão. Apesar de ser "antigo" na internet, o keylogger vem sendo aprimorado. Há registros que é possível capturar áreas de transferência (copiar e colar). Os dados capturados são armazenados temporariamente em memória ou arquivo e posteriormente enviada por e-mail para quem implantou o keylogger na máquina.
+  - De acordo com o artigo no site da FortiNet, Os principais tipos de keylogger são:
+     * Keyloggers de software: consiste de aplicativos que precisam ser instalados no alvo para roubar os dados de digitação. Costuma ser o método mais comum utilizado por hackers;
+     * Keyloggers de hardware: o princípio é o mesmo do anterior, entretanto é necessário que um dispositivo de hardware esteja conectado ao computador alvo
+   - O keylogger não é simples de ser identificado, haja vista que há alguns recursos utilizados pelos desenvolvedores que permitem que esse software seja executado em segundo plano e possa não ser detectado pelo usuário do sistema. Entres os principais pontos a se observar sobre a existência de um keylogger no PC, segundo o site da Serasa Experian são:
+     * Lentidão ou instabilidade no computador;
+     * Atraso na resposta ao digitar (demora a aparecer na tela);
+     * Consumo anormal de recursos de processamento e memória;
+     * Atividades incomuns de rede e envio frequentes a destinos desconhecidos;
+    - Essa ferramenta de malware é extremamente eficaz e cada dia que passa seus desenvolvedores aprimoram sua técnicas, portanto é essencial manter antivírus atualizado em computadores e smartphones, ter cuidado com dispositivos com a tela desbloqueada, emails estranho e com conteúdos suspeitos, propaganda em navegadores de internet, etc.
+
+- 6 - _Conclusão_
+  - O presente trabalho tratou-se de uma pesquisa bibliográfica de artigos e ferramentas baseada em ransomware e keyloggers. O objetivo é alinhar o conhecimento aprendido no curso com o aprofundamento dos conhecimentos disponíveis na internet.
+  - Ambas as ferramentas tratadas nesse curso são eficazes e os profissionais da área de cybersegurança devem estar atentos a brechas e falhas na segurança de seus códigos e softwares estruturantes com vistas a evitar o sequestro de dados ou a instalação de dispositivos que possam capturar dados sensíveis dos usuários.
+  - A linguagem Python mostra-se ser uma ferramenta extremamente valiosa, pois com sua vasta biblioteca é possível desenvolver uma série de ferramentas, ou aproveitar as já existentes, para aumentar a segurança e desenvolver novos dispositivos de segurança.
 
   Referências bibliográficas:
 
@@ -50,3 +67,5 @@ Trabalho a ser entregue ao projeto de Rasonware e Keylog com Python do curso de 
   - _IBM_ https://www.ibm.com/br-pt/think/topics/ransomware
   - _CrowdStrike_ https://www.crowdstrike.com/en-us/cybersecurity-101/ransomware/types-of-ransomware/
   - _Panther Labs Blog_ https://panther.com/blog/python-for-cybersecurity-key-use-cases-and-tools
+  - _Fortinet_ https://www.fortinet.com/br/resources/cyberglossary/what-is-keyloggers
+  - _Serasa Experian_ https://www.serasaexperian.com.br/conteudos/keylogger-o-que-e-como-funciona-e-como-se-proteger/
